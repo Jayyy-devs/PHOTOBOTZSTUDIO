@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snapbotzstudio.vercel.app/sitemap.xml
